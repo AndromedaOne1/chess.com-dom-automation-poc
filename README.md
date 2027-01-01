@@ -1,5 +1,7 @@
 # ♟️ Chess.com DOM Analyzer & Auto-Bot (v7.8)
 
+**English** · [Русский](README.ru.md)
+
 > ⚠️ **DISCLAIMER: FOR EDUCATIONAL PURPOSES ONLY!**
 > This project was created strictly for educational and research purposes to demonstrate vulnerabilities in client-side DOM architecture and the lack of robust anti-automation mechanisms in modern web applications. 
 > 
